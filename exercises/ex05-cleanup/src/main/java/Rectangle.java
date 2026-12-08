@@ -1,3 +1,6 @@
+/**
+ * Represents a rectangle with a width and height.
+ */
 public class Rectangle {
     private double width;
     private double height;
@@ -23,7 +26,7 @@ public class Rectangle {
     }
 
     /**
-     * scales the rectangle
+     * Scales the rectangle.
      *
      * @param factor any double that multiplies both dimensions
      */
